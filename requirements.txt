@@ -1,0 +1,5 @@
+torch>=1.8
+transformers>=4.0.0
+numpy
+
+# Note: install a CPU or GPU build of torch appropriate for your system.
